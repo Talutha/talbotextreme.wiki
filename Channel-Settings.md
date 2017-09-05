@@ -1,9 +1,9 @@
-Initial Channel Settings
-All settings below can only be changed by the channel BROADCASTER
+Initial Channel Settings  
+All settings below can only be changed by the channel BROADCASTER  
 
-Activate/Deactivate Points
-Activates or Deactivates all points on your channel.  Defaults to true.
-!settings points_activated true/false
+Activate/Deactivate Points  
+Activates or Deactivates all points on your channel.  Defaults to true.  
+!settings points_activated true/false  
 
 Change Points Name
 This changes what the bot calls the points on your channel. Can be multiple words.
